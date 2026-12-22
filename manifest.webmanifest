@@ -1,0 +1,15 @@
+{
+  "name": "Liminality Cam 001",
+  "short_name": "Liminality",
+  "description": "An audio-reactive music visualizer on a walnut CRT TV, with security cams on liminal rooms.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#231c19",
+  "theme_color": "#231c19",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
